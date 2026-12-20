@@ -607,3 +607,17 @@ code, pre, .bibtex { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular
   .widget-controls.force-dropdown-controls .choice-select { display: block; }
 }
 .paper-qual-content { position: relative; }
+
+
+
+
+#paper-links .project-button[href="https://citymesh3r.github.io/v2/"] {
+    color: var(--best-text) !important;
+    border-color: var(--best-border) !important;
+    background: var(--best-bg) !important;
+}
+
+#paper-links .project-button[href="https://citymesh3r.github.io/v2/"]:hover {
+    border-color: var(--best-text) !important;
+    background: color-mix(in srgb, var(--best-text) 20%, var(--card-solid)) !important;
+}

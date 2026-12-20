@@ -31,11 +31,11 @@ window.CITYMESH3R_DATA = {
     links: [
       { label: "Arxiv Paper", icon: "ai ai-arxiv", href: "https://arxiv.org/abs/2605.30310" },
       { label: "CVF Paper", icon: "fas fa-file-pdf", href: "https://openaccess.thecvf.com/content/CVPR2026W/USM3D/papers/Paul_City-Mesh3R_Simulation-Ready_City-Scale_3D_Mesh_Reconstruction_from_Multi-View_Images_CVPRW_2026_paper.pdf" },
-      { label: "Newer Work (v2)", icon: "fas fa-rocket", href: "https://citymesh3r.github.io/v2/" },
       { label: "Talk Video", icon: "fas fa-video", href: "#talk" },
       { label: "Qualitative Images", icon: "fas fa-image", href: "#image-comparisons" },
       { label: "Qualitative Videos", icon: "fas fa-play", href: "#videos" },
-      { label: "BibTeX", icon: "fas fa-quote-right", href: "#bibtex" }
+      { label: "BibTeX", icon: "fas fa-quote-right", href: "#bibtex" },
+      { label: "Newer Work (v2)", icon: "fas fa-rocket", href: "https://citymesh3r.github.io/v2/"}
       
     ]
   },
